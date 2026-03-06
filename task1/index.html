@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <title>jQuery Imperative Toggle</title>
+        <script src="http://code.jquery.com/jquery-3.7.1.min.js"></script>
+        <style>
+            .highlight { background-color: yellow; padding: 5px; }
+
+        </style>
+
+    </head>
+    <body>
+        <h1>Lab 1.1: Imperative Approach</h1>
+        <button id="toggleBtn">Toggle Highlight</button>
+        <p id="text">Этот текст меняет стиль через прямой доступ к DOM.</p>
+
+        <script>
+            // Императивный стильпошагово манипулируем DOM [cite: 13, 26]
+            $ (document).ready(function() {
+                $('#toggleBtn').click(function() {
+                    $('#text').toggleClass('highlight'); // Найти элемент и изменить его класс [cite: 39]
+
+                });
+            });
+        </script>
+    </body>
+</html>
